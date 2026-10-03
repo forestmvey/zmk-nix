@@ -10,6 +10,7 @@ Build system and configuration files for generating and building ZMK firmware
 > - Edit for the desired ZMK board and shield(s) in `flake.nix`
 > - Create and edit `config/<shield>.conf` and `config/<shield>.keymap` to your liking
 > - Run `nix run .#flash` to flash firmware or `nix run .#firmware`
+> - Run `nix build .#firmware -L` to build the firmware
 > 
 > 
 > #### Maintenance
